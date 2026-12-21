@@ -42,9 +42,7 @@ Do not attempt to run the application from inside the ZIP.
 
 ### 4. Set up and launch
 
-Open the extracted application folder and follow the included **Quick Start** guide.
-
-It walks you through launching Chaos Unwritten, setting up your owner account and configuring your AI provider.
+Follow our [Quick Start Guide](QUICK-START.md) to launch Chaos Unwritten, create your owner account and connect your AI provider.
 
 ### 5. Unleash the chaos
 
